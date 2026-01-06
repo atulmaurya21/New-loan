@@ -1,0 +1,48 @@
+# Dependencies
+node_modules
+.next
+
+# Build outputs
+out
+.next
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env*.local
+
+# IDE and editor files
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Test files
+coverage
+.nyc_output
+
+# Playwright
+playwright-report
+test-results
+
+# Build analysis
+.next/analyze
+.next/analyze/
+
+# Misc
+*.pem
